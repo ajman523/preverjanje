@@ -1,0 +1,2 @@
+# preverjanje
+uci se konju
